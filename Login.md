@@ -12,11 +12,6 @@ Precondition : Download the application.
 1. Click on Gmail/Facebook button to subscribe.
 2. Redirection to home page with all sports partner's demands.
 
-# Alternative flow : 
---------------------
-
-# Exception flow : 
-------------------
 
 # Post Conditions : 
  The user will receive an email confirmation.
