@@ -3,6 +3,8 @@
 
 ## The goal of our application is to facilitate the search for a partner in sport !
 
+Link of monday: https://dadou2201.monday.com/boards/3559606870
+
 
 
 
